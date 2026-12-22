@@ -7,7 +7,7 @@ numbers = np.arange(0, 100.1, 0.1)
 wins = np.zeros(len(numbers))
 
 for i in range(trials):
-    p = np.random.uniform(0.05, 0.15)
+    p = np.random.uniform(0.05, 0.10)
     depth = np.random.uniform(2, 4)
 
     k = np.random.poisson(depth, n - 1)
